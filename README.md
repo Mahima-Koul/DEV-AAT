@@ -4,9 +4,8 @@
 **Tools:** Python, pandas, NumPy, Matplotlib, Seaborn, Google Colab
 
 ## Datasets
-- CPCB State-wise Waste Data: https://cpcb.nic.in/annual-report.php
-- Swachh Survekshan City Scores: https://sbmurban.org
-
+- CPCB State-wise Waste Data: https://www.data.gov.in/resource/stateut-wise-details-solid-waste-management-central-pollution-control-board-cpcb-annual
+- Swachh Survekshan City Scores: https://data.opencity.in/dataset/swachh-survekshan-ss-results
 ## How to Run
 1. Open `Solid_Waste_EDA.ipynb` in Google Colab
 2. Run all cells in order
