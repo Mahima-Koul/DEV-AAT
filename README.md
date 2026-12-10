@@ -1,4 +1,4 @@
-# Garbage Collection & Solid Waste Management in India
+# Municipal Solid Waste Management in India
 ## Data Exploration and Visualisation Project
 
 **Tools:** Python, pandas, NumPy, Matplotlib, Seaborn, Google Colab
