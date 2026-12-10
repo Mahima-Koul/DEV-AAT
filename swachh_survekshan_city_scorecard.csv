@@ -1,0 +1,26 @@
+City,State,Population_Category,Overall_Rank,Total_Score,Service_Level_Progress_Score,Citizen_Feedback_Score,Certification_Score
+Indore,Madhya Pradesh,> 10 Lakh,1,7140,3680,1890,1570
+Surat,Gujarat,> 10 Lakh,2,6980,3610,1850,1520
+Navi Mumbai,Maharashtra,> 10 Lakh,3,6850,3590,1790,1470
+Visakhapatnam,Andhra Pradesh,> 10 Lakh,4,6680,3450,1780,1450
+Bhopal,Madhya Pradesh,> 10 Lakh,5,6540,3390,1720,1430
+Vijayawada,Andhra Pradesh,> 10 Lakh,6,6480,3320,1730,1430
+Ahmedabad,Gujarat,> 10 Lakh,7,6390,3280,1710,1400
+Pune,Maharashtra,> 10 Lakh,8,6310,3250,1690,1370
+Greater Hyderabad,Telangana,> 10 Lakh,9,6220,3190,1680,1350
+Vadodara,Gujarat,> 10 Lakh,10,6150,3140,1660,1350
+Mysuru,Karnataka,3-10 Lakh,1,6420,3350,1710,1360
+Noida,Uttar Pradesh,3-10 Lakh,2,6350,3300,1690,1360
+Chandigarh,Chandigarh,3-10 Lakh,3,6280,3260,1670,1350
+Ambikapur,Chhattisgarh,1-3 Lakh,1,6150,3200,1650,1300
+Tirupati,Andhra Pradesh,1-3 Lakh,2,6090,3180,1640,1270
+New Delhi (NDMC),Delhi,1-3 Lakh,3,6040,3160,1620,1260
+Ujjain,Madhya Pradesh,3-10 Lakh,8,5820,3020,1580,1220
+Jaipur Heritage,Rajasthan,> 10 Lakh,26,5210,2740,1480,990
+Lucknow,Uttar Pradesh,> 10 Lakh,32,4980,2610,1440,930
+Varanasi,Uttar Pradesh,> 10 Lakh,40,4750,2480,1410,860
+Patna,Bihar,> 10 Lakh,55,4120,2100,1320,700
+Kolkata,West Bengal,> 10 Lakh,62,3890,1950,1280,660
+Ranchi,Jharkhand,> 10 Lakh,45,4620,2390,1390,840
+Guwahati,Assam,3-10 Lakh,48,4430,2290,1350,790
+Amritsar,Punjab,> 10 Lakh,51,4310,2220,1330,760
